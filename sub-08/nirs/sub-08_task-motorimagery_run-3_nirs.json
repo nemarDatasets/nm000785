@@ -1,0 +1,11 @@
+{
+  "TaskName": "motorimagery",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 822.656,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRScout 16x24"
+}

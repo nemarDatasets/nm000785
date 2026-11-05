@@ -1,0 +1,63 @@
+# A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+An open dataset including EEG and fNIRS recordings from 18 subjects performing eight MI tasks from four joints including hand open/close, wrist flexion/extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder [...]
+
+## Source
+
+- Repository: figshare (figshare:24123303)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.24123303
+- URL: https://doi.org/10.6084/m9.figshare.24123303
+- Creators (repository metadata): Yi, Weibo; Chen, Jiaming; Wang, Dan
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1038/s41597-025-05286-0 (A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 141 of 141 selected (nirx files in the release); subjects: 18; total duration: 34.536 h.
+- fNIRS recording files found by the census, by format: {'nirx': 131, 'added_from_listing': 10}. Only the nirx files were converted.
+- 10 nirx files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 161, 'cnt': 141, 'locs': 1}. They stay available from the source repository.
+- The release also contains simultaneous 64-channel EEG (Neuroscan .cnt per block, channel_location_64_neuroscan.locs) and per-subject processed files (subjectN_data_label.mat). These are not converted. run-N is the source block number.
+- Tasks (BIDS task labels): motorimagery.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (NIRx .wl1/.wl2).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 6768}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 18 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Paper: 18 right-handed healthy individuals (8 male, 10 female), aged 22-27. No per-subject table was converted.
+- Census value, population: Healthy (source: paper (gold)).
+
+## Conversion
+
+- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 141 of 141 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 5816 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- trial_type is the NIRx trigger code (1-8) from the header marker table. The repository description lists eight motor-imagery tasks of four joints of one upper limb; the code-to-task mapping is defined by the source release and paper. Durations are not stored in the NIRx markers.
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 2; 3; 4; 5; 6; 7; 8.
+
+## Known gaps
+
+- subject 1: blocks 1-4 are one recording in the source (run-1, 200 markers in four segments: 80/40/40/40)..
+- Source note for subject 5: the first trial in block 6 needs to be dropped (it is kept here as recorded)..
+- Optode positions (NIRx probeInfo.mat) are not converted..
+
