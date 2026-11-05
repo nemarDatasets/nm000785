@@ -1,5 +1,5 @@
 {
-  "Name": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
+  "Name": "EEG and fNIRS during motor tasks in healthy adults (Yi et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

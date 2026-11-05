@@ -1,4 +1,4 @@
-# A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)
+# EEG and fNIRS during motor tasks in healthy adults (Yi et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -61,9 +61,10 @@ An open dataset including EEG and fNIRS recordings from 18 subjects performing e
 - Source note for subject 5: the first trial in block 6 needs to be dropped (it is kept here as recorded)..
 - Optode positions (NIRx probeInfo.mat) are not converted..
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/figshare_24123303/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-025-05286-0

@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/figshare_24123303/ unchanged (19 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "EEG and fNIRS during motor tasks in healthy adults (Yi et al. 2025)" (was "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (19 files, 18,114,724,294 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot fc1fc6c232, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
