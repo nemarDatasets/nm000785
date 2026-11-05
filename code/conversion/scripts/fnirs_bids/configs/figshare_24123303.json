@@ -1,0 +1,22 @@
+{
+ "formats": [
+  "nirx"
+ ],
+ "name": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
+ "task": "motorimagery",
+ "run_regex": "fNIRS/block(\\d+)(?:-\\d+)?/",
+ "subjects_expected": 18,
+ "subjects_evidence": "FineMI.zip has subject1..subject18 folders; paper: 18 right-handed healthy individuals.",
+ "paper_doi": "10.1038/s41597-025-05286-0",
+ "events_note": "trial_type is the NIRx trigger code (1-8) from the header marker table. The repository description lists eight motor-imagery tasks of four joints of one upper limb; the code-to-task mapping is defined by the source release and paper. Durations are not stored in the NIRx markers.",
+ "participants_note": [
+  "Paper: 18 right-handed healthy individuals (8 male, 10 female), aged 22-27. No per-subject table was converted."
+ ],
+ "not_converted_note": "The release also contains simultaneous 64-channel EEG (Neuroscan .cnt per block, channel_location_64_neuroscan.locs) and per-subject processed files (subjectN_data_label.mat). These are not converted. run-N is the source block number.",
+ "known_gaps": [
+  "subject 1: blocks 1-4 are one recording in the source (run-1, 200 markers in four segments: 80/40/40/40).",
+  "Source note for subject 5: the first trial in block 6 needs to be dropped (it is kept here as recorded).",
+  "Optode positions (NIRx probeInfo.mat) are not converted."
+ ],
+ "enumerate_nirx": true
+}

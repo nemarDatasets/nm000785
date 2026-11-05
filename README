@@ -61,3 +61,9 @@ An open dataset including EEG and fNIRS recordings from 18 subjects performing e
 - Source note for subject 5: the first trial in block 6 needs to be dropped (it is kept here as recorded)..
 - Optode positions (NIRx probeInfo.mat) are not converted..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_24123303/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-025-05286-0
