@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG and fNIRS during motor tasks in healthy adults (Yi et al. 2025)",
+  "description": "A multi-modal dataset of simultaneous 64-channel EEG and fNIRS recordings from 18 healthy right-handed adults performing motor imagery tasks. The tasks involve eight movements across four joints of the unilateral upper limb, including hand open/close, wrist, elbow and shoulder movements. This copy provides the fNIRS data converted to BIDS-NIRS (SNIRF) from the original public release.",
+  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm (continuous-wave intensity), alongside simultaneous 64-channel Neuroscan EEG. Participants performed blocks of motor imagery trials, with trigger codes 1-8 marking the task types. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yi, Weibo": {},
     "Chen, Jiaming": {
@@ -8,6 +13,33 @@
     },
     "Wang, Dan": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.24123303",
@@ -30,47 +62,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "383 MB (142 files)"
+    "17.24 GB (161 files)"
   ],
   "formats": [
     ".json",
+    ".mat",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 18 healthy right-handed participants performing eight motor imagery tasks involving four joints of one upper limb (hand, wrist, elbow, shoulder). It is the fNIRS part of a multi-modal EEG-fNIRS release. Raw continuous-wave NIRx data (760 and 850 nm) have been converted to BIDS-NIRS (SNIRF), with events given as trigger codes 1-8.",
-  "methods_description": "NIRx continuous-wave fNIRS (760 and 850 nm) was recorded simultaneously with 64-channel EEG while 18 participants performed eight motor imagery tasks in multiple blocks. Source NIRx files were converted to SNIRF 1.1 without filtering or resampling, with events taken from the header marker table.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "upper limb"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "bd620e148d1b9d431bde9c3f31cde3e3b91de3a7d927ec89c3ca223e9251ece5"
+  "source_hash": "7401b4896c2954daac5cf4be478c0ac52d02f9761cd425740e2b255f9e2ecb3d"
 }
