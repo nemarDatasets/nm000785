@@ -7,5 +7,6 @@
   "RecordingDuration": 801.664,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx Medizintechnik GmbH",
-  "ManufacturersModelName": "NIRScout 16x24"
+  "ManufacturersModelName": "NIRScout 16x24",
+  "NIRSPlacementScheme": "montage according to the 10-5 system, over left hemisphere sensorimotor cortex (around C3/C1) (see README)"
 }

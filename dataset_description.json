@@ -26,5 +26,8 @@
       "URL": "https://doi.org/10.6084/m9.figshare.24123303"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05286-0)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05286-0).",
+  "EthicsApprovals": [
+    "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)."
+  ]
 }
