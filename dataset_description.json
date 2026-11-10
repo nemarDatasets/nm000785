@@ -29,5 +29,9 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05286-0).",
   "EthicsApprovals": [
     "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)."
+  ],
+  "Funding": [
+    "National Natural Science Foundation of China, 12275295",
+    "National Natural Science Foundation of China, 62006014"
   ]
 }
