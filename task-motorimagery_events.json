@@ -8,7 +8,17 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "hand open/close motor imagery",
+      "2": "wrist flexion/extension motor imagery",
+      "3": "wrist abduction/adduction motor imagery",
+      "4": "elbow pronation/supination motor imagery",
+      "5": "elbow flexion/extension motor imagery",
+      "6": "shoulder pronation/supination motor imagery",
+      "7": "shoulder abduction/adduction motor imagery",
+      "8": "shoulder flexion/extension motor imagery"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

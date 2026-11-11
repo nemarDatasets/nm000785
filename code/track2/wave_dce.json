@@ -1,0 +1,81 @@
+{
+ "base": "645fc3890b53ed99966e638ccd7a7ca5d79f64cc",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "645fc3890b53ed99966e638ccd7a7ca5d79f64cc",
+   "json_sha256": "57c24cddedb3d7aee3f81a5505d95c4d0a1824a303580fa70480c42e8dc9a213",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000785.json",
+   "ready_sha256": "cd22bbe93baa1d9a6860e8036c1302e92a1604b1c54a22d24d711f488586f26c"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 8,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "1",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "2",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "3",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "4",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "5",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "6",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "7",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    },
+    {
+     "code": "8",
+     "quote": "In the “NIRS.evt” file, triggers of numbers from 1.0 to 8.0 stand for hand open/close, wrist flexion/ extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder abduction/adduction, and shoulder flexion/extension, respectively.",
+     "source": "https://www.nature.com/articles/s41597-025-05286-0"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-motorimagery_events.json"
+   ],
+   "n_levels": 8,
+   "payload_base": "645fc3890b53ed99966e638ccd7a7ca5d79f64cc",
+   "per_file": [
+    {
+     "codes_added": 8,
+     "file": "task-motorimagery_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": []
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
