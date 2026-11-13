@@ -2,7 +2,7 @@
 
 - Data descriptor: Weibo Yi (first author) (2025). A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb. Scientific Data. https://doi.org/10.1038/s41597-025-05286-0
 - Association: confirmed (data statement: raw EEG-fNIRS recordings at figshare 10.6084/m9.figshare.24123303 / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.24123303 and [...]; N: 18 right-handed healthy adults / deposit 18 sub-* folders, 141 recordings (one per block); task: eight motor imagery tasks of four joints of the right upper limb / deposit TaskName motorimagery; trigger codes 1-8; device: NIRScout (NIRx), 8 sources, 8 detectors, 24 channels, 7.8125 Hz / deposit NIRScout 16x24 (NIRx), 7.8125 Hz, 760/850; 8 sources, 8 detectors, 24 pairs; authors: Yi W, Chen J, Wang D et al. (Scientific Data data descriptor) / deposit Authors: Yi, Weibo; Chen, Jiaming; Wang, Dan).
-- Match made by the facts lane against commit df9d74c011034266d932a482abeb5d0580ce2a70; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit df9d74c01103 of this dataset.
 - Licence of the copy used: creativecommons.org/licenses/by-nc-nd/4.0/ (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
