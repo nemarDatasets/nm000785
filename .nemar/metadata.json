@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during motor imagery of right upper-limb joint movements in healthy adults (Yi et al. 2025)",
-  "description": "A multi-modal dataset of simultaneous fNIRS and 64-channel EEG recordings from 18 right-handed healthy adults performing motor imagery of eight right upper-limb joint movements. The tasks cover hand open/close, wrist, elbow and shoulder movements. The fNIRS data were recorded with a NIRx NIRScout system (8 sources, 8 detectors, 24 channels, 760/850 nm) and are provided in BIDS-NIRS (SNIRF) format over 141 recordings.",
-  "methods_description": "fNIRS was recorded with a NIRScout (NIRx) system at 7.8125 Hz using 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex, placed according to the 10-5 system. EEG was recorded simultaneously with a 64-channel Neuroscan system. Participants performed eight motor imagery tasks in blocks, with trigger codes 1-8 marking trial types.",
+  "description": "This dataset contains simultaneous fNIRS and 64-channel EEG recordings from 18 healthy right-handed adults performing motor imagery of eight right upper-limb joint movements. The movements span the hand, wrist, elbow and shoulder. fNIRS was acquired with a NIRx NIRScout (8 sources, 8 detectors, 24 channels, 760/850 nm) over left sensorimotor cortex. This copy converts the fNIRS data to BIDS-NIRS (SNIRF), with trigger codes 1-8 marking the tasks.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (8 sources, 8 detectors, 24 channels, 7.8125 Hz, wavelengths 760 and 850 nm). The montage followed the 10-5 system over left sensorimotor cortex. EEG was recorded simultaneously with a 64-channel Neuroscan system. Participants performed eight motor imagery tasks in blocks. Raw NIRx files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,14 +30,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -92,5 +85,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "a63bddbd8129711409b1a2f430bcf7bf07e560a4dc134e0e517236372e3fb5d4"
+  "source_hash": "df36ead16152ecacaa1baa622da1cf02d8720f70c9a6a990f49d5aa3ade97f44"
 }
