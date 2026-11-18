@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during motor imagery of right upper-limb joint movements in healthy adults (Yi et al. 2025)",
-  "description": "This dataset contains simultaneous fNIRS and 64-channel EEG recordings from 18 healthy right-handed adults performing motor imagery of eight right upper-limb joint movements. The movements span the hand, wrist, elbow and shoulder. fNIRS was acquired with a NIRx NIRScout (8 sources, 8 detectors, 24 channels, 760/850 nm) over left sensorimotor cortex. This copy converts the fNIRS data to BIDS-NIRS (SNIRF), with trigger codes 1-8 marking the tasks.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (8 sources, 8 detectors, 24 channels, 7.8125 Hz, wavelengths 760 and 850 nm). The montage followed the 10-5 system over left sensorimotor cortex. EEG was recorded simultaneously with a 64-channel Neuroscan system. Participants performed eight motor imagery tasks in blocks. Raw NIRx files were converted to SNIRF without filtering or resampling.",
+  "description": "A multi-modal dataset of simultaneous EEG and fNIRS recordings from 18 right-handed healthy adults performing eight motor imagery tasks involving four joints of the right upper limb (hand, wrist, elbow, shoulder). fNIRS was acquired with a NIRx NIRScout system (8 sources, 8 detectors, 24 channels, 760/850 nm) over left sensorimotor cortex. This copy is converted to BIDS-NIRS (SNIRF) with 141 recordings and event markers for trigger codes 1-8.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout (8 sources, 8 detectors, 24 channels, 7.8125 Hz, wavelengths 760 and 850 nm) placed according to the 10-5 system over left hemisphere sensorimotor cortex, together with simultaneous 64-channel Neuroscan EEG. Participants performed eight motor imagery tasks in blocks. Raw NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "sensorimotor cortex"
     }
   ],
   "related_identifiers": [
@@ -85,5 +85,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "df36ead16152ecacaa1baa622da1cf02d8720f70c9a6a990f49d5aa3ade97f44"
+  "source_hash": "5804cc14a122fc94892e9c06bb02192c8057384dbdea7456e03013ade2efb006"
 }
