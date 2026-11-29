@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 18 healthy right-handed adults performing eight motor imagery tasks involving four joints of the right upper limb (hand, wrist, elbow, shoulder). It is the fNIRS part of a multi-modal EEG-fNIRS release, converted to BIDS-NIRS (SNIRF) from NIRx continuous-wave recordings (760/850 nm, 8 sources, 8 detectors, 24 channels). It supports research on brain-computer interfaces and motor imagery decoding of multiple joint types.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system at 7.8125 Hz using 8 sources and 8 detectors (24 channels) at 760 and 850 nm, placed over left hemisphere sensorimotor cortex according to the 10-5 system. Simultaneous 64-channel EEG was acquired in the original release. Participants performed eight motor imagery tasks, marked by trigger codes 1-8, across multiple blocks.",
+  "description": "This dataset contains fNIRS recordings (with simultaneous EEG in the source release) from 18 healthy, right-handed adults performing motor imagery of eight tasks across four joints of the right upper limb: hand, wrist, elbow, and shoulder. The NIRx recordings (760/850 nm, 8 sources, 8 detectors, 24 channels) are converted to BIDS-NIRS in SNIRF format, with template optode positions and trigger-coded events. The dataset supports research on brain-computer interfaces and multi-joint motor imagery decoding.",
+  "methods_description": "fNIRS was recorded with a NIRScout (NIRx) system at 7.8125 Hz using 8 sources and 8 detectors (24 channels) at wavelengths of 760 and 850 nm. Participants performed eight motor imagery tasks in blocks, with trigger codes 1-8 marking the tasks. Simultaneous 64-channel Neuroscan EEG was also recorded in the source release. Raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,12 @@
       "term": "upper limb"
     },
     {
-      "term": "multi-modal"
+      "term": "Near-Infrared Spectroscopy"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -71,7 +76,7 @@
     "nirs"
   ],
   "sizes": [
-    "17.24 GB (161 files)"
+    "17.62 GB (302 files)"
   ],
   "formats": [
     ".json",
@@ -86,5 +91,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "9f861814d19b135508c906a93d444159ae62bdea7bde6d19523e04f0792f53b3"
+  "source_hash": "d6e34805ad5885fcb657922e0e540b6de437250cb30301ec4b5d704539c7f9f5"
 }
