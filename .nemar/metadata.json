@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
-  "description": "This dataset contains fNIRS recordings (with simultaneous EEG in the source release) from 18 healthy, right-handed adults performing motor imagery of eight tasks across four joints of the right upper limb: hand, wrist, elbow, and shoulder. The NIRx recordings (760/850 nm, 8 sources, 8 detectors, 24 channels) are converted to BIDS-NIRS in SNIRF format, with template optode positions and trigger-coded events. The dataset supports research on brain-computer interfaces and multi-joint motor imagery decoding.",
-  "methods_description": "fNIRS was recorded with a NIRScout (NIRx) system at 7.8125 Hz using 8 sources and 8 detectors (24 channels) at wavelengths of 760 and 850 nm. Participants performed eight motor imagery tasks in blocks, with trigger codes 1-8 marking the tasks. Simultaneous 64-channel Neuroscan EEG was also recorded in the source release. Raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
+  "title": "Data",
+  "description": "A simultaneous EEG and fNIRS dataset from 18 healthy right-handed adults performing motor imagery of eight right upper-limb joint movements across four joints: hand, wrist, elbow, and shoulder. The fNIRS recordings were acquired with a NIRx NIRScout system and converted to BIDS-NIRS (SNIRF). They include 3D template optode positions and event markers for each block.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 at 7.8125 Hz using two wavelengths (760 and 850 nm), alongside 64-channel Neuroscan EEG. Participants performed motor imagery blocks with eight trigger-coded tasks. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,18 +24,15 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "upper limb"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "brain-computer interface"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -82,7 +79,6 @@
     ".json",
     ".mat",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -91,5 +87,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "d6e34805ad5885fcb657922e0e540b6de437250cb30301ec4b5d704539c7f9f5"
+  "source_hash": "ba8bd7911874c784493d1f0526f63a7092f5bb70531e5abed430df8d3e67f4bd"
 }
