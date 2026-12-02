@@ -1,5 +1,5 @@
 {
-  "Name": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
+  "Name": "Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -22,7 +22,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.24123303",
+      "DOI": "10.6084/m9.figshare.24123303",
       "URL": "https://doi.org/10.6084/m9.figshare.24123303"
     }
   ],
@@ -34,5 +34,5 @@
     "National Natural Science Foundation of China, 12275295",
     "National Natural Science Foundation of China, 62006014"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }

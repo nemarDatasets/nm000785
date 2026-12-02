@@ -1,4 +1,4 @@
-# A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)
+# Data
 
 In short: fNIRS and EEG during motor imagery of right upper-limb joint movements in healthy adults (Yi et al. 2025).
 
@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 An open dataset including EEG and fNIRS recordings from 18 subjects performing eight MI tasks from four joints including hand open/close, wrist flexion/extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder [...]
 
+
+## Citation and contact
+
+Yi, Weibo, Chen, Jiaming, Wang, Dan. "Data". https://doi.org/10.6084/m9.figshare.24123303. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:24123303)
@@ -19,6 +24,17 @@ An open dataset including EEG and fNIRS recordings from 18 subjects performing e
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1038/s41597-025-05286-0 (A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)..
+
+
+## At a glance
+
+- 18 participant(s); 141 SNIRF recording(s); task(s): motorimagery; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
