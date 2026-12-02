@@ -1,4 +1,4 @@
-# Data
+# fNIRS and EEG during motor imagery of unilateral upper-limb joint movements
 
 In short: fNIRS and EEG during motor imagery of right upper-limb joint movements in healthy adults (Yi et al. 2025).
 
@@ -18,17 +18,17 @@ Yi, Weibo, Chen, Jiaming, Wang, Dan. "Data". https://doi.org/10.6084/m9.figshare
 ## Source
 
 - Repository: figshare (figshare:24123303)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.24123303
-- URL: https://doi.org/10.6084/m9.figshare.24123303
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.24123303.v3
+- URL: https://doi.org/10.6084/m9.figshare.24123303.v3
 - Creators (repository metadata): Yi, Weibo; Chen, Jiaming; Wang, Dan
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1038/s41597-025-05286-0 (A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb) [dataset config (reviewed)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
 - Ethics approvals recorded in dataset_description.json: All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)..
 
 
@@ -58,7 +58,7 @@ Yi, Weibo, Chen, Jiaming, Wang, Dan. "Data". https://doi.org/10.6084/m9.figshare
 ## Conversion
 
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS mapping is included as sourcedata/subject_map.tsv (anonymous subject codes 1-18 mapped to BIDS labels 01-18).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 141 of 141 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions).
@@ -85,7 +85,7 @@ Yi, Weibo, Chen, Jiaming, Wang, Dan. "Data". https://doi.org/10.6084/m9.figshare
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/figshare_24123303/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- Included fNIRS and EEG material: all 141 fNIRS recordings from Figshare v3 (10.6084/m9.figshare.24123303.v3) are converted signal-identically to BIDS SNIRF under sub-*/nirs/ (with no acquisition dates retained), and the 18 per-subject processed MATLAB EEG/fNIRS files (subject1_data_label.mat through subject18_data_label.mat) are retained under sourcedata/figshare_24123303/ along with MANIFEST.tsv and EXCLUDED.tsv. The redundant 15.26 GB raw archive FineMI.zip (which contained 141 NIRx .hdr/.inf headers with day-level acquisition dates and raw Neuroscan .cnt EEG files) has been omitted from sourcedata/ and remains available from Figshare v3 at https://doi.org/10.6084/m9.figshare.24123303.v3.
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.

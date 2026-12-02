@@ -1,5 +1,5 @@
 {
-  "Name": "Data",
+  "Name": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -9,7 +9,8 @@
     "Wang, Dan"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.24123303",
+    "https://doi.org/10.6084/m9.figshare.24123303.v3",
+    "https://figshare.com/articles/dataset/Data/24123303/3",
     "https://doi.org/10.1038/s41597-025-05286-0"
   ],
   "GeneratedBy": [
@@ -22,11 +23,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.24123303",
-      "URL": "https://doi.org/10.6084/m9.figshare.24123303"
+      "DOI": "10.6084/m9.figshare.24123303.v3",
+      "URL": "https://doi.org/10.6084/m9.figshare.24123303",
+      "Version": "3"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05286-0).",
+  "HowToAcknowledge": "Please cite the original Figshare v3 release: Weibo Yi, Jiaming Chen, Dan Wang (2025). \"Data\" (Figshare version 3). https://doi.org/10.6084/m9.figshare.24123303.v3 — and the accompanying Scientific Data descriptor: Yi et al. (2025), https://doi.org/10.1038/s41597-025-05286-0.",
   "EthicsApprovals": [
     "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)."
   ],
@@ -34,5 +36,5 @@
     "National Natural Science Foundation of China, 12275295",
     "National Natural Science Foundation of China, 62006014"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

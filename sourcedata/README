@@ -1,6 +1,6 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR BIDS release
 
-## figshare_24123303/: the original release, exactly as downloaded
+## figshare_24123303/: the original release (metadata and manifests retained; see notes below)
 
 - Source: figshare figshare:24123303, DOI https://doi.org/10.6084/m9.figshare.24123303, URL https://doi.org/10.6084/m9.figshare.24123303
 - Title (repository metadata): Data
@@ -21,3 +21,6 @@ Every original file was screened (archives and office files member by member, HD
 
 - Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd, cc-by-nc-nd)). Citation: A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb, Scientific Data 2025, https://doi.org/10.1038/s41597-025-05286-0.
 
+## Updates in this release
+
+- Removed and not included: the redundant 15.26 GB raw archive sourcedata/figshare_24123303/FineMI.zip because its 141 NIRx .hdr/.inf headers carried day-level acquisition dates; all 141 fNIRS recordings are preserved signal-identically under sub-*/nirs/ (no acquisition dates) and the 18 processed MATLAB files (subject*_data_label.mat), MANIFEST.tsv, and EXCLUDED.tsv are retained. Pinned source version to Figshare v3 (https://doi.org/10.6084/m9.figshare.24123303.v3).
