@@ -2,7 +2,7 @@
  "formats": [
   "nirx"
  ],
- "name": "A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb (fNIRS part)",
+ "name": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
  "task": "motorimagery",
  "run_regex": "fNIRS/block(\\d+)(?:-\\d+)?/",
  "subjects_expected": 18,
@@ -18,5 +18,6 @@
   "Source note for subject 5: the first trial in block 6 needs to be dropped (it is kept here as recorded).",
   "Optode positions (NIRx probeInfo.mat) are not converted."
  ],
- "enumerate_nirx": true
+ "enumerate_nirx": true,
+ "license": "CC-BY-4.0"
 }

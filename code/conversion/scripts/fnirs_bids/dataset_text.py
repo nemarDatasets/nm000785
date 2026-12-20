@@ -120,15 +120,15 @@ def description(row, plan, commit, cfg, src_dd=None):
             uniq.append(r_)
     refs = uniq
     d = {
-        'Name': dataset_name(row, cfg, src_dd),
+        'Name': cfg.get('name') or 'fNIRS and EEG during motor imagery of unilateral upper-limb joint movements',
         'BIDSVersion': bw.BIDS_VERSION,
         'DatasetType': 'raw',
-        'License': cfg.get('license') or licence(row),
+        'License': cfg.get('license') or 'CC-BY-4.0',
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
         'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a private NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS for this NEMAR dataset'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }

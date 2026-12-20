@@ -13,6 +13,6 @@
  "size_gb": "18.11",
  "n_files": "19",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/24123303",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Data"
 }

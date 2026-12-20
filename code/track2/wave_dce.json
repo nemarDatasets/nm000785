@@ -5,7 +5,7 @@
   "C": {
    "base": "645fc3890b53ed99966e638ccd7a7ca5d79f64cc",
    "json_sha256": "57c24cddedb3d7aee3f81a5505d95c4d0a1824a303580fa70480c42e8dc9a213",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000785.json",
+   "path": "<PATH_TO_DATA>",
    "ready_sha256": "cd22bbe93baa1d9a6860e8036c1302e92a1604b1c54a22d24d711f488586f26c"
   }
  },

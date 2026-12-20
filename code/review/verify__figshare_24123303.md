@@ -1,5 +1,5 @@
 VERIFY: RESOLVED
-Verifier: lane 7 code A, 2026-11-05T07:01Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/work/figshare_24123303/bids; config enumerate_nirx (convert.py add_census_gaps: NIRx .wl1 listing pass, copies dropped only by md5).
+Verifier: lane 7 code A, 2026-11-05T07:01Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6<PATH_TO_DATA>/bids; config enumerate_nirx (convert.py add_census_gaps: NIRx .wl1 listing pass, copies dropped only by md5).
 P1-1 RESOLVED conversion_report n_selected 141, n_ok 141 (131 census + added_from_listing 10, listing_copies 0); README "10 nirx files missing from the census inventory ... were found in the archive listing and converted"; the interim known_gaps line removed; sub-04 now 8 runs. Gate events 5816 = 5816, 18 subjects. (The census measure itself still dedupes by name+size; that is census code, not changed here.)
 P1-2 RESOLVED unchanged (run = source block number).
 

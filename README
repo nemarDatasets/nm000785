@@ -1,104 +1,64 @@
 # fNIRS and EEG during motor imagery of unilateral upper-limb joint movements
 
-In short: fNIRS and EEG during motor imagery of right upper-limb joint movements in healthy adults (Yi et al. 2025).
-
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--025--05286--0-blue)](https://doi.org/10.1038/s41597-025-05286-0)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-imagery dataset from Figshare Version 3 (`10.6084/m9.figshare.24123303.v3`, upstream record title `"Data"`) and its companion *Scientific Data* descriptor by Yi, Chen, and Wang (2025, https://doi.org/10.1038/s41597-025-05286-0). Because the upstream Figshare record title `"Data"` is 4 characters (<25-character minimum), `dataset_description.json` `Name` uses a descriptive scientific title while citing `"Data"` and `10.6084/m9.figshare.24123303.v3` explicitly.
 
-## Original description (repository metadata, shortened)
+## Citation and upstream source
 
-An open dataset including EEG and fNIRS recordings from 18 subjects performing eight MI tasks from four joints including hand open/close, wrist flexion/extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder [...]
+- **Upstream Figshare record title**: `"Data"`
+- **Pinned upstream dataset DOI & version**: https://doi.org/10.6084/m9.figshare.24123303.v3 (`Version 3`, Figshare `24123303`)
+- **Creators**: Yi, Weibo; Chen, Jiaming; Wang, Dan (Publication year: 2025)
+- **Companion *Scientific Data* article**: Yi, W., Chen, J., & Wang, D. (2025). *A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb*. *Scientific Data*, https://doi.org/10.1038/s41597-025-05286-0.
 
+## Licence and ethics
 
-## Citation and contact
+- **Licence**: `CC-BY-4.0` (matching Creative Commons Attribution 4.0 International on Figshare Version 3; full official text in `LICENSE`).
+- **Ethics approval** (verbatim from Yi et al., *Scientific Data*, 2025, Methods > Subjects):
+  > "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)."
+  All participants signed written informed consent prior to the experiment.
 
-Yi, Weibo, Chen, Jiaming, Wang, Dan. "Data". https://doi.org/10.6084/m9.figshare.24123303. This deposit is a signal-identical BIDS conversion of that release.
+## Dataset summary (At a glance)
 
-## Source
+- **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 `NIRSCWAMPLITUDE` converted from NIRx `.hdr`/`.wl1`/`.wl2`)
+- **Participants**: `18` right-handed healthy adults (`sub-01` through `sub-18`, aged 22–27 years, 8 male / 10 female per paper; 0 BIDS session levels)
+- **Recordings & duration**: `141` SNIRF recordings (`task-motorimagery`, `run-1`..`run-8` corresponding to recording blocks; note `sub-01` `run-1` concatenates blocks 1–4 in the upstream export), `34.54` hours total
+- **Device & wavelengths**: NIRx Medizintechnik GmbH NIRScout 16x24 (`760` and `850` nm, left-hemisphere sensorimotor cortex 10-5 cap shared with EEG electrodes)
+- **Channels per recording**: `48` `NIRSCWAMPLITUDE` channels per recording (`24` source-detector pairs across `8` sources and `8` detectors x `2` wavelengths `760`/`850` nm; `6,768` channels summed across all 141 runs)
+- **Sampling rate**: `7.81 Hz` (`7.8125 Hz` exact)
 
-- Repository: figshare (figshare:24123303)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.24123303.v3
-- URL: https://doi.org/10.6084/m9.figshare.24123303.v3
-- Creators (repository metadata): Yi, Weibo; Chen, Jiaming; Wang, Dan
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1038/s41597-025-05286-0 (A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb) [dataset config (reviewed)]
+## Acquisition-date handling and included fNIRS & EEG material
 
+1. **Zero day-level acquisition dates**: All `141` converted BIDS SNIRF files under `sub-*/nirs/*_nirs.snirf` omit acquisition dates from `/nirs/metaDataTags` (`0` `snirf-measurement-date` findings across 141/141 SNIRF files). The redundant 15.26 GB raw archive `FineMI.zip` — whose 141 native NIRx `.hdr`/`.inf` headers held day-level acquisition dates — has been removed from `sourcedata/figshare_24123303/`.
+2. **Exact fNIRS and EEG material included vs. upstream**:
+   - **BIDS `sub-01/`..`sub-18/nirs/`**: All `141` raw continuous-wave fNIRS recordings converted signal-identically from NIRx `.hdr`/`.wl1`/`.wl2` to SNIRF 1.1 (verified with `mne.io.read_raw_snirf`), including 3-D ICBM152 template optode coordinates (in mm) extracted from upstream `NIRS_probeInfo.mat` and `5,816` trigger events across `141` `*_events.tsv` files (`trial_type` codes `1`–`8` representing the eight right-upper-limb joint motor-imagery tasks across hand, wrist, elbow, and shoulder).
+   - **Retained in `sourcedata/` (`23` files total)**: All `18` per-subject processed multimodal EEG + fNIRS MATLAB data files (`sourcedata/figshare_24123303/subject1_data_label.mat` through `subject18_data_label.mat`, screened clean with `0` date strings), plus `MANIFEST.tsv`, `EXCLUDED.tsv`, `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/subject_map.tsv` (`1`–`18` -> `01`–`18`).
+   - **Available at upstream Figshare Version 3 (`FineMI.zip`)**: The `141` raw 64-channel Neuroscan `.cnt` EEG recordings and `channel_location_64_neuroscan.locs` inside `FineMI.zip` are not converted to BIDS EEG here and remain publicly downloadable at https://doi.org/10.6084/m9.figshare.24123303.v3.
 
-## Licence and ethics status (2026-12-02)
+## Known notes from upstream
 
-- Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
-- Ethics approvals recorded in dataset_description.json: All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)..
+- In `sub-01`, blocks 1–4 were recorded as a single continuous file (`run-1`, 200 markers across four segments of 80/40/40/40 trials).
+- Upstream depositor note for `sub-05` block 6 (`run-6`): the first trial is flagged for exclusion during downstream analysis and is preserved as recorded in the raw BIDS file.
 
+## Directory layout
 
-## At a glance
-
-- 18 participant(s); 141 SNIRF recording(s); task(s): motorimagery; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 141 of 141 selected (nirx files in the release); subjects: 18; total duration: 34.536 h.
-- fNIRS recording files found by the census, by format: {'nirx': 131, 'added_from_listing': 10}. Only the nirx files were converted.
-- 10 nirx files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 161, 'cnt': 141, 'locs': 1}. They stay available from the source repository.
-- The release also contains simultaneous 64-channel EEG (Neuroscan .cnt per block, channel_location_64_neuroscan.locs) and per-subject processed files (subjectN_data_label.mat). These are not converted. run-N is the source block number.
-- Tasks (BIDS task labels): motorimagery.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (NIRx .wl1/.wl2).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 6768}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 18 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Paper: 18 right-handed healthy individuals (8 male, 10 female), aged 22-27. No per-subject table was converted.
-- Census value, population: Healthy (source: paper (gold)).
-
-## Conversion
-
-- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-to-BIDS mapping is included as sourcedata/subject_map.tsv (anonymous subject codes 1-18 mapped to BIDS labels 01-18).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 141 of 141 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions).
-
-## Optode positions
-
-- The recording files now carry 3D optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
-- Source: the NIRStar `*_probeInfo.mat` files of the release (next to each recording in FineMI.zip, subject*/fNIRS/block*/NIRS_probeInfo.mat; fields probeInfo.probes.coords_s3 and coords_d3; probeInfo.headmodel = 'ICBM152'). All 141 probeInfo files of the release hold the same optode coordinates (8 sources, 8 detectors), so one layout is used for every recording.
-- These are template positions of the cap layout on a standard head model written by the acquisition software. They were not digitised per participant. The probeInfo files carry no unit field; the values are centimetres (the convention of this NIRx format, as read by MNE-Python's NIRx reader, and the only reading under which the distances match the nominal values of the NIRStar headers) and are written here in millimetres. coordsystem.json says Other because the files do not state the exact template variant or coordinate frame.
-- Source-detector distances computed from these positions: 32.2-41.9 mm for the regular channels (the NIRStar headers give nominal 30 mm).
-- The 2D layout coordinates of probeInfo (coords_s2/coords_d2, unitless drawing coordinates) are not converted.
-
-## Events
-
-- 5816 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- trial_type is the NIRx trigger code (1-8) from the header marker table. The repository description lists eight motor-imagery tasks of four joints of one upper limb; the code-to-task mapping is defined by the source release and paper. Durations are not stored in the NIRx markers.
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 2; 3; 4; 5; 6; 7; 8.
-
-## Known gaps
-
-- subject 1: blocks 1-4 are one recording in the source (run-1, 200 markers in four segments: 80/40/40/40)..
-- Source note for subject 5: the first trial in block 6 needs to be dropped (it is kept here as recorded)..
-- Optode positions were added on 2026-11-28 from files of the release (see Optode positions).
-
-## Source data, code and quality checks (version 1.0.2)
-
-- Included fNIRS and EEG material: all 141 fNIRS recordings from Figshare v3 (10.6084/m9.figshare.24123303.v3) are converted signal-identically to BIDS SNIRF under sub-*/nirs/ (with no acquisition dates retained), and the 18 per-subject processed MATLAB EEG/fNIRS files (subject1_data_label.mat through subject18_data_label.mat) are retained under sourcedata/figshare_24123303/ along with MANIFEST.tsv and EXCLUDED.tsv. The redundant 15.26 GB raw archive FineMI.zip (which contained 141 NIRx .hdr/.inf headers with day-level acquisition dates and raw Neuroscan .cnt EEG files) has been omitted from sourcedata/ and remains available from Figshare v3 at https://doi.org/10.6084/m9.figshare.24123303.v3.
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-025-05286-0
-
-## Paper and verification
-
-- Data descriptor: Weibo Yi (first author) (2025). A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb. Scientific Data. https://doi.org/10.1038/s41597-025-05286-0
-- Association with this dataset: confirmed (data statement: raw EEG-fNIRS recordings at figshare 10.6084/m9.figshare.24123303 / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.24123303 and [...]; N: 18 right-handed healthy adults / deposit 18 sub-* folders, 141 recordings (one per block); task: eight motor imagery tasks of four joints of the right upper limb / deposit TaskName motorimagery; trigger codes 1-8; device: NIRScout (NIRx), 8 sources, 8 detectors, 24 channels, 7.8125 Hz / deposit NIRScout 16x24 (NIRx), 7.8125 Hz, 760/850; 8 sources, 8 detectors, 24 pairs; authors: Yi W, Chen J, Wang D et al. (Scientific Data data descriptor) / deposit Authors: Yi, Weibo; Chen, Jiaming; Wang, Dan).
-- Checked against this deposit at commit df9d74c01103 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the data descriptor in this deposit: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
-- Agrees (7): device.make (NIRx); device.model (NIRScout); device.sampling_rate_hz (7.8125); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (24); participants.n (18).
-- Filled in from the data descriptor (2): NIRSPlacementScheme = montage according to the 10-5 system, over left hemisphere sensorimotor cortex (around C3/C1) (see README) in *_nirs.json (141 files) (doi:10.1038/s41597-025-05286-0, Methods > Data collection and preprocessing, paragraph 9; rule: descriptive); EthicsApprovals = All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved numbe [...] in dataset_description.json (doi:10.1038/s41597-025-05286-0, Methods > Subjects, paragraph 6).
-- Stated by the data descriptor, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (5): placement.holder (the 64-channel EEG recording cap (shared with EEG electrodes)); placement.regions (left hemisphere sensorimotor cortex (around C3/C1)); participants.age_range (22, 27); participants.age_unit (years); participants.population (adults).
-- Disagrees (0): nothing.
-- Ethics (data descriptor): "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)." (doi:10.1038/s41597-025-05286-0, Methods > Subjects, paragraph 6); consent: "Before the experiment, all participants signed the informed consent.".
+```text
+nm000785/
+├── dataset_description.json
+├── README
+├── CHANGES
+├── LICENSE
+├── participants.tsv
+├── participants.json
+├── task-motorimagery_events.json
+├── sub-01/ .. sub-18/            # 18 participant directories (141 SNIRF runs under nirs/)
+├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
+└── sourcedata/                   # 23 files: 18 per-subject multimodal .mat files + 5 text provenance/manifest files
+    ├── LICENCE-source.txt
+    ├── README
+    ├── subject_map.tsv
+    └── figshare_24123303/
+        ├── EXCLUDED.tsv
+        ├── MANIFEST.tsv
+        └── subject1_data_label.mat .. subject18_data_label.mat
+```

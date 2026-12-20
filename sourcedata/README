@@ -1,26 +1,13 @@
-# sourcedata of this NEMAR BIDS release
+# Source provenance (`sourcedata/`)
 
-## figshare_24123303/: the original release (metadata and manifests retained; see notes below)
+## `figshare_24123303/`: retained per-subject MATLAB files and checksum manifests
 
-- Source: figshare figshare:24123303, DOI https://doi.org/10.6084/m9.figshare.24123303, URL https://doi.org/10.6084/m9.figshare.24123303
-- Title (repository metadata): Data
-- Retrieved: 2026-11-03T22:25:04Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 19 of 19 original files (18,114,724,294 of 18,114,724,294 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: figshare_24123303/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 19}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 21 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: figshare_24123303/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Paper
-
-- Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd, cc-by-nc-nd)). Citation: A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb, Scientific Data 2025, https://doi.org/10.1038/s41597-025-05286-0.
-
-## Updates in this release
-
-- Removed and not included: the redundant 15.26 GB raw archive sourcedata/figshare_24123303/FineMI.zip because its 141 NIRx .hdr/.inf headers carried day-level acquisition dates; all 141 fNIRS recordings are preserved signal-identically under sub-*/nirs/ (no acquisition dates) and the 18 processed MATLAB files (subject*_data_label.mat), MANIFEST.tsv, and EXCLUDED.tsv are retained. Pinned source version to Figshare v3 (https://doi.org/10.6084/m9.figshare.24123303.v3).
+- **Upstream source**: Figshare `24123303` (`Version 3`), DOI https://doi.org/10.6084/m9.figshare.24123303.v3
+- **Upstream Figshare record title**: `"Data"` (4 characters; companion *Scientific Data* article title: *"A multi-modal dataset of electroencephalography and functional near-infrared spectroscopy recordings for motor imagery of multi-types of joints from unilateral upper limb"*, https://doi.org/10.1038/s41597-025-05286-0)
+- **Creators**: Yi, Weibo; Chen, Jiaming; Wang, Dan
+- **Licence**: `CC-BY-4.0` (https://creativecommons.org/licenses/by/4.0/legalcode); see `sourcedata/LICENCE-source.txt`.
+- **Retained files in `sourcedata/` (23 files total)**:
+  - `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/subject_map.tsv` (anonymous numeric subject codes `1`–`18` mapped to BIDS `01`–`18`).
+  - `sourcedata/figshare_24123303/MANIFEST.tsv` and `sourcedata/figshare_24123303/EXCLUDED.tsv` (per-file sizes, SHA-256/MD5 checksums with 19/19 MD5 matches against Figshare Version 3, and date-screen counts).
+  - `sourcedata/figshare_24123303/subject1_data_label.mat` through `subject18_data_label.mat` (`18` per-subject processed multimodal EEG/fNIRS MATLAB files, verified clean with `date_strings = 0`).
+- **Omitted upstream archive (`FineMI.zip`)**: The 15.26 GB archive `FineMI.zip` (the 19th file in Figshare Version 3, containing 141 raw NIRx `.hdr`/`.inf` headers with day-level acquisition dates plus 141 raw Neuroscan `.cnt` EEG files) is omitted from `sourcedata/figshare_24123303/` so zero day-level NIRx acquisition dates remain in the release. All 141 fNIRS recordings from `FineMI.zip` are preserved signal-identically in BIDS `sub-*/nirs/*_nirs.snirf` without acquisition dates, and `FineMI.zip` remains available at https://doi.org/10.6084/m9.figshare.24123303.v3.
