@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
-  "description": "A multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded during motor imagery of eight unilateral right upper-limb joint movements involving the hand, wrist, elbow and shoulder. Eighteen healthy right-handed adults took part. Continuous-wave fNIRS was acquired over the left sensorimotor cortex and is provided here in BIDS-NIRS (SNIRF) format. Processed EEG and fNIRS MATLAB files are retained in sourcedata.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.8125 Hz) using 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex, on a 10-5 cap shared with the EEG electrodes. Participants performed motor imagery of eight right upper-limb joint movements, with trial events marked by trigger codes 1-8. Raw 64-channel Neuroscan EEG was recorded simultaneously and is available from the upstream Figshare record.",
+  "description": "A multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded during motor imagery of eight unilateral right upper-limb joint movements (hand, wrist, elbow, shoulder) in 18 healthy right-handed adults. EEG was recorded simultaneously with the fNIRS. This BIDS-NIRS release converts the continuous-wave fNIRS recordings to SNIRF with event markers and template optode coordinates. Processed multimodal EEG and fNIRS MATLAB files are retained as source data.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.8125 Hz) over the left sensorimotor cortex using a 10-5 cap shared with EEG electrodes. 8 sources and 8 detectors formed 24 source-detector pairs. Raw 64-channel Neuroscan EEG was recorded simultaneously. Participants performed motor imagery of eight right upper-limb joint tasks across recording blocks (runs). NIRx files were converted to SNIRF 1.1 and BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "upper limb"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "upper limb"
     },
     {
       "term": "sensorimotor cortex"
@@ -89,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5401870364aebe9ab4d08f352833ebc5cc9ff763e684ea08645d40a4877825bd"
+  "source_hash": "9163f078b4bb9870d4c81cd4ec2b60210878ad0cf6e2b4fa519aa5eb464c2e8e"
 }
