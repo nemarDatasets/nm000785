@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
-  "description": "This dataset contains simultaneous fNIRS and 64-channel EEG recordings from 18 healthy right-handed adults performing motor imagery of eight unilateral upper-limb joint movements across four joints (hand, wrist, elbow, shoulder). It is a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying the Scientific Data descriptor, with template optode positions and per-run event markers. The data support research on multi-joint motor imagery decoding and hybrid EEG-fNIRS brain-computer interfaces.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 system (8 sources, 8 detectors, wavelengths 760 and 850 nm, 7.8125 Hz sampling) simultaneously with 64-channel Neuroscan EEG. Participants performed eight motor imagery tasks in multiple blocks, and trial triggers (codes 1-8) were stored as event markers. Raw NIRx exports were converted signal-identically to SNIRF 1.1.",
+  "description": "A multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded during motor imagery of eight unilateral right upper-limb joint movements involving the hand, wrist, elbow and shoulder. Eighteen healthy right-handed adults took part. Continuous-wave fNIRS was acquired over the left sensorimotor cortex and is provided here in BIDS-NIRS (SNIRF) format. Processed EEG and fNIRS MATLAB files are retained in sourcedata.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.8125 Hz) using 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex, on a 10-5 cap shared with the EEG electrodes. Participants performed motor imagery of eight right upper-limb joint movements, with trial events marked by trigger codes 1-8. Raw 64-channel Neuroscan EEG was recorded simultaneously and is available from the upstream Figshare record.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,16 +24,13 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
       "term": "upper limb"
     },
     {
-      "term": "multimodal"
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "sensorimotor cortex"
     }
   ],
   "related_identifiers": [
@@ -92,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3de2fab38ef0c31ee275dbd4dc9771de3782d6ae6829c21953ff215b74b1bb66"
+  "source_hash": "5401870364aebe9ab4d08f352833ebc5cc9ff763e684ea08645d40a4877825bd"
 }
