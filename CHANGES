@@ -1,9 +1,12 @@
+1.0.18	2026-12-21
+  - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/.
+
 1.0.17	2026-12-21
   - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
 
 1.0.16	2026-12-20
   - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License and updated SourceDatasets[0].URL to versioned DOI https://doi.org/10.6084/m9.figshare.24123303.v3 (Version 3).
-  - Reconciled README and sourcedata/README with exact BIDS structure (18 participants, 141 SNIRF recordings, 48 channels/recording, 7.81 Hz / 7.8125 Hz sampling rate), acquisition-date handling, included fNIRS SNIRF and 18 per-subject multimodal MATLAB files (22 total files in sourcedata/; removed sourcedata/subject_map.tsv crosswalk), and Directory layout section.
+  - Reconciled README and sourcedata/README with exact BIDS structure (18 participants, 141 SNIRF recordings, 48 channels/recording, 7.81 Hz / 7.8125 Hz sampling rate), acquisition-date handling, included fNIRS SNIRF and 18 per-subject multimodal MATLAB files (22 total files in sourcedata/; removed sourcedata/participant_table.tsv crosswalk), and Directory layout section.
   - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders, aligned dataset_text.py and figshare_24123303.json Name/License metadata, and standardized tab-dated CHANGES headers.
 
 1.0.15	2026-12-02

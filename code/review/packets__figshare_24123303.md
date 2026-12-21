@@ -163,7 +163,7 @@ NEMAR BIDS conversion of a public fNIRS data release, converted to BIDS-NIRS (BI
 
 ## Original description (repository metadata, shortened)
 
-An open dataset including EEG and fNIRS recordings from 18 subjects performing eight MI tasks from four joints including hand open/close, wrist flexion/extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder [...]
+An open dataset including EEG and fNIRS recordings from 18 subjects performing eight MI tasks from four joints including hand open/close, wrist flexion/extension, wrist abduction/adduction, elbow pronation/supination, elbow flexion/extension, shoulder pronation/supination, shoulder ...
 
 ## Source
 
