@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
-  "description": "A multimodal dataset of continuous-wave functional near-infrared spectroscopy (fNIRS) recorded during motor imagery of eight unilateral right upper-limb joint movements (hand, wrist, elbow, shoulder). Data from 18 healthy right-handed adults were acquired with a NIRx NIRScout system over the left sensorimotor cortex, with simultaneous 64-channel EEG in the original release. This BIDS-NIRS release provides SNIRF recordings with optode coordinates and trial events, and the processed multimodal data are retained as source data.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 at 760 and 850 nm (7.81 Hz) using 8 sources and 8 detectors (24 source-detector pairs) on a 10-5 cap shared with EEG electrodes over the left sensorimotor cortex. Participants performed motor imagery of eight right upper-limb joint movements across multiple blocks. Original NIRx files were converted to SNIRF 1.1 with ICBM152 template optode coordinates.",
+  "description": "A multimodal dataset of functional near-infrared spectroscopy (fNIRS) and electroencephalography recordings from 18 healthy right-handed adults performing motor imagery of eight unilateral right upper-limb joint movements spanning the hand, wrist, elbow, and shoulder. This BIDS-NIRS release converts the continuous-wave fNIRS recordings to SNIRF with optode coordinates and trial events. Processed multimodal MATLAB files are retained in sourcedata.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.8125 Hz) over the left-hemisphere sensorimotor cortex using a 10-5 cap shared with EEG electrodes. 64-channel Neuroscan EEG was recorded simultaneously. Participants performed motor imagery of eight joint movements across 8 recording blocks, and written informed consent was obtained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,11 +33,6 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -96,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "64a0c1a5270f7bd2e07c80c3ee46d85a8a264406f6444381bdf3fddfb57f3e89"
+  "source_hash": "105fdec58bc57d9e1ffe6c81406bae4bf6c3c2a442fcaf18df80e25c85021a70"
 }
