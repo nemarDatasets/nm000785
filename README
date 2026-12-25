@@ -1,5 +1,7 @@
 # fNIRS and EEG during motor imagery of unilateral upper-limb joint movements
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--025--05286--0-blue)](https://doi.org/10.1038/s41597-025-05286-0)
 
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-imagery dataset from Figshare Version 3 (`10.6084/m9.figshare.24123303.v3`, upstream record title `"Data"`) and its companion *Scientific Data* descriptor by Yi, Chen, and Wang (2025, https://doi.org/10.1038/s41597-025-05286-0). Because the upstream Figshare record title `"Data"` is 4 characters (<25-character minimum), `dataset_description.json` `Name` uses a descriptive scientific title while citing `"Data"` and `10.6084/m9.figshare.24123303.v3` explicitly.
