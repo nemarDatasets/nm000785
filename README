@@ -1,7 +1,5 @@
 # fNIRS and EEG during motor imagery of unilateral upper-limb joint movements
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--025--05286--0-blue)](https://doi.org/10.1038/s41597-025-05286-0)
 
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-imagery dataset from Figshare Version 3 (`10.6084/m9.figshare.24123303.v3`, upstream record title `"Data"`) and its companion *Scientific Data* descriptor by Yi, Chen, and Wang (2025, https://doi.org/10.1038/s41597-025-05286-0). Because the upstream Figshare record title `"Data"` is 4 characters (<25-character minimum), `dataset_description.json` `Name` uses a descriptive scientific title while citing `"Data"` and `10.6084/m9.figshare.24123303.v3` explicitly.
@@ -31,10 +29,10 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-im
 
 ## Acquisition-date handling and included fNIRS & EEG material
 
-1. **Zero day-level acquisition dates**: All `141` converted BIDS SNIRF files under `sub-*/nirs/*_nirs.snirf` omit acquisition dates from `/nirs/metaDataTags` (`0` `snirf-measurement-date` findings across 141/141 SNIRF files). The redundant 15.26 GB raw archive `FineMI.zip` — whose 141 native NIRx `.hdr`/`.inf` headers held day-level acquisition dates — has been removed from `sourcedata/figshare_24123303/`.
+1. **Zero day-level acquisition dates**: All `141` converted BIDS SNIRF files under `sub-*/nirs/*_nirs.snirf` omit acquisition dates from `/nirs/metaDataTags` (`0` `snirf-measurement-date` findings across 141/141 SNIRF files). The redundant 15.26 GB raw archive `FineMI.zip` — whose 141 native NIRx `.hdr`/`.inf` headers held day-level acquisition dates — is not part of this copy.
 2. **Exact fNIRS and EEG material included vs. upstream**:
-   - **BIDS `sub-01/`..`sub-18/nirs/`**: All `141` raw continuous-wave fNIRS recordings converted signal-identically from NIRx `.hdr`/`.wl1`/`.wl2` to SNIRF 1.1 (verified with `mne.io.read_raw_snirf`), including 3-D ICBM152 template optode coordinates (in mm) extracted from upstream `NIRS_probeInfo.mat` and `5,816` trigger events across `141` `*_events.tsv` files (`trial_type` codes `1`–`8` representing the eight right-upper-limb joint motor-imagery tasks across hand, wrist, elbow, and shoulder).
-   - **Retained in `sourcedata/` (`22` files total)**: All `18` per-subject processed multimodal EEG + fNIRS MATLAB data files (`sourcedata/figshare_24123303/subject1_data_label.mat` through `subject18_data_label.mat`, screened clean with `0` date strings), plus `MANIFEST.tsv`, `EXCLUDED.tsv`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt` (no `participant_table.tsv` crosswalk is shipped; `sub-01`–`sub-18` correspond directly to `subject1`–`subject18`).
+   - **BIDS `sub-01/`..`sub-18/nirs/`**: All `141` raw continuous-wave fNIRS recordings converted signal-identically from NIRx `.hdr`/`.wl1`/`.wl2` to SNIRF 1.1 (verified with `mne.io.read_raw_snirf`), with 3-D ICBM152 template optode coordinates (in mm) extracted from upstream `NIRS_probeInfo.mat` and `5,816` trigger events across `141` `*_events.tsv` files (`trial_type` codes `1`–`8` representing the eight right-upper-limb joint motor-imagery tasks across hand, wrist, elbow, and shoulder).
+   - **Original source files**: this copy ships no `sourcedata/`. The 18 processed EEG + fNIRS MATLAB files (`subject1_data_label.mat` through `subject18_data_label.mat`) are available from Figshare Version 3.
    - **Available at upstream Figshare Version 3 (`FineMI.zip`)**: The `141` raw 64-channel Neuroscan `.cnt` EEG recordings and `channel_location_64_neuroscan.locs` inside `FineMI.zip` are not converted to BIDS EEG here and remain publicly downloadable at https://doi.org/10.6084/m9.figshare.24123303.v3.
 
 ## Known notes from upstream
@@ -55,12 +53,5 @@ nm000785/
 ├── task-motorimagery_events.json
 ├── sub-01/ .. sub-18/            # 18 participant directories
 │   └── nirs/                     # 141 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
-├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
-└── sourcedata/                   # 22 files: 18 per-subject multimodal .mat files + 4 text provenance/manifest files
-    ├── LICENCE-source.txt
-    ├── README
-    └── figshare_24123303/
-        ├── EXCLUDED.tsv
-        ├── MANIFEST.tsv
-        └── subject1_data_label.mat .. subject18_data_label.mat
+└── code/                         # Conversion, pipeline, paper_match, processing, and QC scripts
 ```
