@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
-  "description": "A multimodal dataset of continuous-wave fNIRS (with companion EEG in the upstream release) recorded from 18 healthy right-handed adults performing motor imagery of eight unilateral right upper-limb joint movements across the hand, wrist, elbow, and shoulder. This BIDS-NIRS release converts 141 NIRx recordings to SNIRF 1.1, with optode coordinates and trial events. It supports research on brain-computer interfaces and multimodal decoding of fine motor imagery.",
-  "methods_description": "fNIRS was acquired with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.8125 Hz) using 8 sources and 8 detectors (24 channels) over the left sensorimotor cortex, on a 10-5 cap shared with the EEG electrodes. Participants performed eight motor imagery tasks in multiple runs. The upstream release also contains 64-channel Neuroscan EEG recordings.",
+  "description": "This dataset provides continuous-wave fNIRS recordings from 18 healthy right-handed adults performing motor imagery of eight right upper-limb joint movements spanning the hand, wrist, elbow, and shoulder. Recordings were made over the left sensorimotor cortex with a NIRScout system (760 and 850 nm) at 7.81 Hz. They are organized in BIDS-NIRS (SNIRF) format with trigger events. The data are a BIDS conversion of the multimodal EEG and fNIRS release on Figshare.",
+  "methods_description": "Raw continuous-wave fNIRS was acquired with a NIRx NIRScout 16x24 system (8 sources, 8 detectors, 24 channels, 760 and 850 nm, 7.8125 Hz) using a 10-5 cap over the left sensorimotor cortex shared with the EEG electrodes. Participants performed motor imagery of eight right upper-limb joint tasks across multiple runs. Native NIRx files were converted to SNIRF 1.1 with ICBM152 template optode coordinates and trial events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,13 +24,13 @@
       "term": "motor imagery"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "upper limb"
     },
     {
-      "term": "multimodal"
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "sensorimotor cortex"
     }
   ],
   "related_identifiers": [
@@ -76,7 +76,7 @@
     "nirs"
   ],
   "sizes": [
-    "17.62 GB (302 files)"
+    "14.96 GB (284 files)"
   ],
   "formats": [
     ".json",
@@ -88,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0548e2f836f5fc226a707cc85b43a64b87c4b7bd5ebb2f9ea5d00d1593c1d29e"
+  "source_hash": "8a7e0c54a6564bd9fc15c445bca04ce8fa10d5876b12e1b7e4305cedee748b63"
 }
