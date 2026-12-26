@@ -1,2 +1,0 @@
-BIDS conversion and metadata verification summary: VERDICT=PASS / VERIFY=RESOLVED.
-Review notes: code/review/figshare_24123303.md, code/review/packets__figshare_24123303.md, code/review/verify__figshare_24123303.md

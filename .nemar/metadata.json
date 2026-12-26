@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
-  "description": "A multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded during motor imagery of eight unilateral right upper-limb joint movements (hand, wrist, elbow, shoulder) in 18 healthy right-handed adults. This BIDS-NIRS release converts the raw continuous-wave NIRx recordings to SNIRF with template optode coordinates and trigger events. The simultaneously recorded EEG is described in the companion Scientific Data paper and remains available in the upstream Figshare deposit.",
+  "title": "Data (Weibo Yi et al., 2025)",
+  "description": "Raw continuous-wave fNIRS from 18 adults performing eight motor imagery tasks with the right upper limb. The 141 SNIRF recordings include trigger events and template optode coordinates. The simultaneous EEG and processed MATLAB files remain at Figshare, version 3.",
   "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.81 Hz) with 8 sources and 8 detectors (24 channels) over the left sensorimotor cortex using a 10-5 cap shared with EEG electrodes. Participants performed eight motor imagery tasks across up to eight recording blocks. Raw NIRx files were converted to SNIRF 1.1 with trial event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements`.
+Automated signal quality and feasibility summary for `Data (Weibo Yi et al., 2025)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

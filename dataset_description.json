@@ -1,5 +1,5 @@
 {
-  "Name": "Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
+  "Name": "Data (Weibo Yi et al., 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (scripts/fnirs_bids)",
+      "Name": "fnirs_bids",
       "Version": "fc1fc6c232",
       "CodeURL": "https://github.com/nemarDatasets/nm000785/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -24,7 +24,7 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.24123303.v3",
-      "URL": "https://doi.org/10.6084/m9.figshare.24123303.v3",
+      "URL": "https://figshare.com/articles/dataset/Data/24123303/3",
       "Version": "3"
     }
   ],
@@ -36,5 +36,5 @@
     "National Natural Science Foundation of China, 12275295",
     "National Natural Science Foundation of China, 62006014"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }

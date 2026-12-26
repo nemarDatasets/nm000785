@@ -120,7 +120,7 @@ def description(row, plan, commit, cfg, src_dd=None):
             uniq.append(r_)
     refs = uniq
     d = {
-        'Name': cfg.get('name') or 'fNIRS and EEG during motor imagery of unilateral upper-limb joint movements',
+        'Name': dataset_name(row, cfg, src_dd),
         'BIDSVersion': bw.BIDS_VERSION,
         'DatasetType': 'raw',
         'License': cfg.get('license') or 'CC-BY-4.0',
@@ -129,8 +129,8 @@ def description(row, plan, commit, cfg, src_dd=None):
         'GeneratedBy': [{'Name': 'fnirs_bids converter (scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
                          'Description': 'Conversion of the public release to BIDS-NIRS for this NEMAR dataset'}],
-        'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').replace('https://doi.org/', 'doi:') or None),
-                                              ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
+        'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').removeprefix('https://doi.org/') or None),
+                                              ('Version', row.get('dataset_version')), ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
     if pd:
         d['HowToAcknowledge'] = f'Please cite the original data release and the associated paper (doi:{pd}).'

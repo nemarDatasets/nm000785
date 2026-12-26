@@ -1,3 +1,9 @@
+1.0.21	2026-12-26
+  - Name changed to "Data (Weibo Yi et al., 2025)" to distinguish the short Figshare title. Linked the version 3 record directly.
+  - Clarified fNIRS coverage, EEG exclusions, event counts and the unknown date and time fields in README.md.
+  - Replaced the cached file inventory with direct enumeration of FineMI.zip and stopped exporting a participant mapping. Retired the old validator dump, intermediate review notes and paper comparisons.
+  - Refreshed the NeuralReport summary and figures. The recordings and trigger events are unchanged.
+
 1.0.20	2026-12-26
   - Removed the remaining personal contact addresses and the ids of two unrelated datasets from the scripts under code/.
   - Name is now the Figshare record title "Data" followed by the previous descriptive name; README title set to match.

@@ -19,7 +19,17 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Read the pinned source directly. Equal file sizes do not imply duplicate runs.
+from zipfile import ZipFile
+with ZipFile(os.path.join(src, 'FineMI.zip')) as archive:
+    members = archive.namelist()
+runs = sorted(name for name in members if name.endswith('/NIRS.wl1'))
+if len(runs) != 141 or len(set(runs)) != 141:
+    raise ValueError('Expected 141 distinct NIRx runs in Figshare release 3')
+for run in runs:
+    if any(run[:-3] + suffix not in members for suffix in ('wl2', 'hdr', 'evt')):
+        raise ValueError('Incomplete NIRx recording in FineMI.zip')
+meas = {'recordings': [{'format': 'nirx', 'path': 'FineMI.zip!' + name} for name in runs]}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas
