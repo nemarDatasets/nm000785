@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data v3 (Yi et al., 2025)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight upper-limb joint movements with the right arm. It contains 141 raw recordings in SNIRF format, acquired over the left sensorimotor cortex with 24 source-detector pairs at two wavelengths, along with trigger events. The simultaneous EEG and processed MATLAB files remain in the original Figshare release.",
-  "methods_description": "Recordings used a NIRx NIRScout 16x24 system sampled at 7.8125 Hz, with 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex at 760 and 850 nm. Participants performed eight imagined movement conditions (hand, wrist, elbow, and shoulder movements) across blocks of about 40 trials. Optode positions follow the ICBM152 template cap layout.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight upper-limb joint movements with the right arm. It contains 141 raw recordings in SNIRF format with trigger events and template optode positions over the left sensorimotor cortex. The simultaneous EEG and processed MATLAB files remain in the original Figshare release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 system at 7.8125 Hz using 8 sources and 8 detectors forming 24 source-detector pairs over the left sensorimotor cortex, measured at 760 and 850 nm. Participants imagined eight types of upper-limb movements (hand, wrist, elbow, shoulder) across blocks of trials. Raw light intensities were converted to SNIRF 1.1 with BIDS events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -92,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b0f76a0bb685387290dc4287e6a9e6f5f5c4ccc5f66f95a5f515f033f3065e84"
+  "source_hash": "74d60d114cf4f5dffec4d18186145db9a23e14a2371ed4392c04b5badbca5710"
 }
