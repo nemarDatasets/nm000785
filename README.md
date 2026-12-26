@@ -1,4 +1,4 @@
-# Data v3 (Yi et al., 2025)
+# Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)
 
 This BIDS-NIRS release contains all 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery tasks with the right upper limb. The simultaneous EEG recordings and processed MATLAB files remain on Figshare. Only the fNIRS recordings were converted to BIDS.
 

@@ -1,5 +1,5 @@
 {
-  "Name": "Data v3 (Yi et al., 2025)",
+  "Name": "Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -28,7 +28,7 @@
       "Version": "3"
     }
   ],
-  "HowToAcknowledge": "Please cite the original Figshare v3 release: Weibo Yi, Jiaming Chen, Dan Wang (2025). \"Data\" (Figshare version 3). https://doi.org/10.6084/m9.figshare.24123303.v3 — and the accompanying Scientific Data descriptor: Yi et al. (2025), https://doi.org/10.1038/s41597-025-05286-0.",
+  "HowToAcknowledge": "Please cite the original Figshare v3 release: Weibo Yi, Jiaming Chen, Dan Wang (2025). \"Data\" (Figshare version 3). https://doi.org/10.6084/m9.figshare.24123303.v3 \u2014 and the accompanying Scientific Data descriptor: Yi et al. (2025), https://doi.org/10.1038/s41597-025-05286-0.",
   "EthicsApprovals": [
     "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)."
   ],
