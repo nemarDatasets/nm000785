@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data: Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)",
-  "description": "This dataset contains 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow, and shoulder joint movements). Data were acquired over the left sensorimotor cortex with a 24-pair NIRx montage and converted to BIDS-NIRS in SNIRF format with trigger events. Simultaneous EEG and processed MATLAB files remain available in the original Figshare release.",
-  "methods_description": "Recordings used a NIRx NIRScout 16x24 system sampled at 7.8125 Hz, with 8 sources and 8 detectors forming 24 source-detector pairs over the left sensorimotor cortex. Each pair was measured at 760 and 850 nm, giving 48 channels per run. Participants imagined eight types of right upper-limb joint movements. Optode positions are ICBM152 template coordinates.",
+  "description": "This dataset contains 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow, and shoulder joints). Data were acquired with a NIRx NIRScout system using 24 source-detector pairs over the left sensorimotor cortex at 760 and 850 nm, and are provided in SNIRF format with trigger events. It is a BIDS-NIRS conversion of the fNIRS portion of a multimodal EEG-fNIRS release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 at 7.8125 Hz using 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex, at 760 and 850 nm (48 amplitude channels per run). Participants performed eight motor imagery conditions across blocks, totaling 34.5 hours of recording. Optode positions are ICBM152 template cap coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5de5384d295d24004ccc6ef4755228d558c9eac7a5b40ac4915a48785fce6de1"
+  "source_hash": "b650851214b75b391d3c3c523c348cb3c229c933a841553ed8e7ff4343671d45"
 }
