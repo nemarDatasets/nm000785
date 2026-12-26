@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data v3 (Yi et al., 2025)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight upper-limb joint movements with the right arm. It contains 141 raw recordings in SNIRF format with trigger events and template optode positions over the left sensorimotor cortex. The simultaneous EEG and processed MATLAB files remain in the original Figshare release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 system at 7.8125 Hz using 8 sources and 8 detectors forming 24 source-detector pairs over the left sensorimotor cortex, measured at 760 and 850 nm. Participants imagined eight types of upper-limb movements (hand, wrist, elbow, shoulder) across blocks of trials. Raw light intensities were converted to SNIRF 1.1 with BIDS events.",
+  "title": "Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow and shoulder). It contains 141 raw SNIRF runs (about 34.5 hours) with 48 channels over the left sensorimotor cortex, plus trigger events. The simultaneous EEG and processed MATLAB files remain in the original Figshare release.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout 16x24 at 7.8125 Hz, using 8 sources and 8 detectors forming 24 source-detector pairs at 760 and 850 nm over the left sensorimotor cortex. Participants imagined eight types of right upper-limb movements, and trigger codes mark each imagery condition. Optode positions are ICBM152 template coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,11 @@
       "term": "motor imagery"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "upper limb"
     },
     {
@@ -28,11 +33,6 @@
     },
     {
       "term": "sensorimotor cortex"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "74d60d114cf4f5dffec4d18186145db9a23e14a2371ed4392c04b5badbca5710"
+  "source_hash": "63122ab3ecab5ba4f6ed0f37d6c9eb837d3905d407564695767edbf927a3d646"
 }
