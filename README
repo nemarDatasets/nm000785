@@ -16,7 +16,8 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-im
 - **Licence**: `CC-BY-4.0` (matching Creative Commons Attribution 4.0 International on Figshare Version 3; full official text in `LICENSE`).
 - **Ethics approval** (verbatim from Yi et al., *Scientific Data*, 2025, Methods > Subjects):
   > "All the experiments conducted in this study were approved by the ethical committee of Tianjin University (approved number: TJUE-210)."
-  All participants signed written informed consent prior to the experiment.
+- **Informed consent** (same section):
+  > "Before the experiment, all participants signed the informed consent."
 
 ## Dataset summary (At a glance)
 
@@ -53,5 +54,7 @@ nm000785/
 ├── task-motorimagery_events.json
 ├── sub-01/ .. sub-18/            # 18 participant directories
 │   └── nirs/                     # 141 runs: *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
+├── derivatives/
+│   └── neuralreport/             # Automated signal quality report (report.html, summary.json)
 └── code/                         # Conversion, pipeline, paper_match, processing, and QC scripts
 ```

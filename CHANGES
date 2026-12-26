@@ -1,3 +1,9 @@
+1.0.20	2026-12-26
+  - Removed the remaining personal contact addresses and the ids of two unrelated datasets from the scripts under code/.
+  - Quoted the informed-consent sentence of the data descriptor word for word in README.
+  - Described the edits to the converter copy, paper_match/ and track2/ in code/README.
+  - Added an automated quality-control report under derivatives/neuralreport/ (light tier: all 141 recordings loaded, figures from three participants). No recording, channel or event file changed.
+
 1.0.19	2026-12-25
   - Aligned README, its directory layout and code/README with the removal of sourcedata/; the original files remain at Figshare Version 3.
   - Simplified the participant_id description in participants.json and added .gitattributes. No recording, channel or event file changed.
