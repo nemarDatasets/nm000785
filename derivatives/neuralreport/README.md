@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Data v3 (Yi et al., 2025)`.
+Automated signal quality and feasibility summary for `Data: Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

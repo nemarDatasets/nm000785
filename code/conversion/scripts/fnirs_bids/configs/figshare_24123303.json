@@ -2,7 +2,7 @@
   "formats": [
     "nirx"
   ],
-  "name": "Data v3 (Yi et al., 2025)",
+  "name": "Data: Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)",
   "task": "motorimagery",
   "run_regex": "fNIRS/block(\\d+)(?:-\\d+)?/",
   "subjects_expected": 18,

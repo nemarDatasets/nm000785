@@ -6,11 +6,13 @@ This BIDS-NIRS release contains all 141 raw continuous-wave fNIRS recordings fro
 
 Weibo Yi, Jiaming Chen and Dan Wang (2025). *Data*. [Figshare, version 3](https://figshare.com/articles/dataset/Data/24123303/3). Dataset DOI [10.6084/m9.figshare.24123303.v3](https://doi.org/10.6084/m9.figshare.24123303.v3).
 
-Please cite the dataset and the [Scientific Data descriptor](https://doi.org/10.1038/s41597-025-05286-0). The dataset licence is Creative Commons Attribution 4.0 International (CC-BY-4.0). See LICENSE for the terms.
+Please cite the dataset and the [Scientific Data descriptor](https://doi.org/10.1038/s41597-025-05286-0). The [DataCite record for this version](https://api.datacite.org/dois/10.6084/m9.figshare.24123303.v3) specifies Creative Commons Attribution 4.0 International (CC-BY-4.0). See LICENSE for the terms.
 
 ## Coverage and privacy
 
-The conversion used all 141 NIRx recording folders in FineMI.zip. Each contains a pair of wavelength files, a header and event information. The BIDS files contain the raw light intensities in SNIRF 1.1 format, trigger events and template optode positions. The original archive and its native headers are excluded from the current tree. The SNIRF MeasurementDate and MeasurementTime fields both contain `unknown`.
+The conversion used all 141 NIRx recording folders in FineMI.zip. Each contains a pair of wavelength files, a header and event information. The BIDS files contain the raw light intensities in SNIRF 1.1 format, trigger events and template optode positions. The current release excludes FineMI.zip and its 141 native NIRx headers because the headers contain acquisition dates. In every SNIRF file, both `MeasurementDate` and `MeasurementTime` contain `unknown`.
+
+Earlier Git revisions include the archive, 18 MATLAB files and earlier copies of the 141 SNIRF recordings. Those copies represent the same runs and should not be counted as additional recordings.
 
 The 141 EEG recordings in Neuroscan CNT format, the EEG electrode location file and the 18 separate processed MATLAB files are available in the source release. This tree contains no EEG signals or original source archive.
 

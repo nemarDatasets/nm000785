@@ -1,3 +1,7 @@
+1.0.23	2026-12-26
+  - Name changed to "Data: Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)" to identify the modality and task. Aligned the README, converter configuration and NeuralReport summary.
+  - Documented why the dated NIRx headers are excluded, distinguished earlier copies from the 141 current runs and linked the licence for Figshare DOI 10.6084/m9.figshare.24123303.v3. No signals or events changed.
+
 1.0.22	2026-12-26
   - Name changed to "Data v3 (Yi et al., 2025)" to identify the Figshare release and first author.
   - Added the rounded sampling rate alongside its exact value and updated references to retired review notes.
