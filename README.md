@@ -1,4 +1,4 @@
-# Data (Weibo Yi et al., 2025)
+# Data v3 (Yi et al., 2025)
 
 This BIDS-NIRS release contains all 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery tasks with the right upper limb. The simultaneous EEG recordings and processed MATLAB files remain on Figshare. Only the fNIRS recordings were converted to BIDS.
 
@@ -16,7 +16,7 @@ The 141 EEG recordings in Neuroscan CNT format, the EEG electrode location file 
 
 ## Recordings
 
-The NIRx NIRScout 16x24 sampled at 7.8125 Hz. The 8 sources and 8 detectors formed 24 source–detector pairs over the left sensorimotor cortex. Each pair was measured at 760 and 850 nm, giving 48 amplitude channels per run. The optode coordinates in millimetres describe the ICBM152 template cap layout. They are shared template positions.
+The NIRx NIRScout 16x24 sampled at 7.8125 Hz (7.81 Hz rounded). The 8 sources and 8 detectors formed 24 source–detector pairs over the left sensorimotor cortex. Each pair was measured at 760 and 850 nm, giving 48 amplitude channels per run. The optode coordinates in millimetres describe the ICBM152 template cap layout. They are shared template positions.
 
 The recordings total 34.536 hours. The label `task-motorimagery` covers all eight imagery conditions. Run numbers follow the source blocks. For one participant, run 1 contains blocks 1–4 in a single recording with 200 markers, followed by runs 5–8. The other 17 participants each have eight runs. The source note for sub-05 recommends excluding the first trial of run 6 from analysis. This release preserves it.
 

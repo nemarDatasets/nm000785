@@ -1,5 +1,5 @@
 {
-  "Name": "Data (Weibo Yi et al., 2025)",
+  "Name": "Data v3 (Yi et al., 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -36,5 +36,5 @@
     "National Natural Science Foundation of China, 12275295",
     "National Natural Science Foundation of China, 62006014"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }

@@ -1,3 +1,7 @@
+1.0.22	2026-12-26
+  - Name changed to "Data v3 (Yi et al., 2025)" to identify the Figshare release and first author.
+  - Added the rounded sampling rate alongside its exact value and updated references to retired review notes.
+
 1.0.21	2026-12-26
   - Name changed to "Data (Weibo Yi et al., 2025)" to distinguish the short Figshare title. Linked the version 3 record directly.
   - Clarified fNIRS coverage, EEG exclusions, event counts and the unknown date and time fields in README.md.
@@ -9,7 +13,7 @@
   - Name is now the Figshare record title "Data" followed by the previous descriptive name; README title set to match.
   - Shortened older CHANGES entries; no version or date changed.
   - Quoted the informed-consent sentence of the data descriptor word for word in README.
-  - Described the edits to the converter copy, paper_match/ and track2/ in code/README.
+  - Described the edits to the converter copy, the paper comparison and track2/ in code/README.
   - Added an automated quality-control report under derivatives/neuralreport/ (light tier: all 141 recordings loaded, figures from three participants). No recording, channel or event file changed.
 
 1.0.19	2026-12-25
@@ -77,7 +81,7 @@
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1038/s41597-025-05286-0).
 
 1.0.3	2026-11-08
-  - Paper/report match (2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit df9d74c01103; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (2026-11-08): the original comparison with commit df9d74c01103 and the README section "Paper and verification".
   - No copy of the data descriptor added: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: NIRSPlacementScheme added to 141 sidecar files (descriptive fields stated by the data descriptor); no value from the data changed.

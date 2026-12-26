@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Data (Weibo Yi et al., 2025)`.
+Automated signal quality and feasibility summary for `Data v3 (Yi et al., 2025)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
