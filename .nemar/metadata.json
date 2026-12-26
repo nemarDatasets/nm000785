@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
-  "description": "A BIDS-NIRS release of a multimodal motor-imagery dataset from 18 right-handed healthy adults performing motor imagery of eight right upper-limb joint movements (hand, wrist, elbow, shoulder). It contains 141 raw continuous-wave fNIRS recordings in SNIRF format, acquired over the left-hemisphere sensorimotor cortex, with event markers and template optode coordinates. Simultaneous 64-channel EEG is described in the companion Scientific Data paper and remains available in the upstream Figshare record.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system at 760 and 850 nm (7.8125 Hz), using 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex on a 10-5 cap shared with the EEG electrodes. Participants performed eight motor imagery tasks across recording blocks. Original NIRx files were converted to SNIRF 1.1 with trigger events exported to BIDS events files.",
+  "title": "Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
+  "description": "A multimodal dataset of functional near-infrared spectroscopy (fNIRS) recorded during motor imagery of eight unilateral right upper-limb joint movements (hand, wrist, elbow, shoulder) in 18 healthy right-handed adults. This BIDS-NIRS release converts the raw continuous-wave NIRx recordings to SNIRF with template optode coordinates and trigger events. The simultaneously recorded EEG is described in the companion Scientific Data paper and remains available in the upstream Figshare deposit.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRScout 16x24 system (760 and 850 nm, 7.81 Hz) with 8 sources and 8 detectors (24 channels) over the left sensorimotor cortex using a 10-5 cap shared with EEG electrodes. Participants performed eight motor imagery tasks across up to eight recording blocks. Raw NIRx files were converted to SNIRF 1.1 with trial event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -97,5 +96,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "350404ee4acfef6dbc4bb7beadcb48a74cd141429ca9dfe2f79374ae7a2b2d02"
+  "source_hash": "b0f7459a9eaedb4633b68e63f81567287d6fc9ed9d32554dc36ddc8d9b408d84"
 }
