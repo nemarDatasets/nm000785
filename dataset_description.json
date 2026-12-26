@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
+  "Name": "Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

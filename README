@@ -1,8 +1,8 @@
-# fNIRS and EEG during motor imagery of unilateral upper-limb joint movements
+# Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--025--05286--0-blue)](https://doi.org/10.1038/s41597-025-05286-0)
 
-BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-imagery dataset from Figshare Version 3 (`10.6084/m9.figshare.24123303.v3`, upstream record title `"Data"`) and its companion *Scientific Data* descriptor by Yi, Chen, and Wang (2025, https://doi.org/10.1038/s41597-025-05286-0). Because the upstream Figshare record title `"Data"` is 4 characters (<25-character minimum), `dataset_description.json` `Name` uses a descriptive scientific title while citing `"Data"` and `10.6084/m9.figshare.24123303.v3` explicitly.
+BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) release of the multimodal motor-imagery dataset from Figshare Version 3 (`10.6084/m9.figshare.24123303.v3`, upstream record title `"Data"`) and its companion *Scientific Data* descriptor by Yi, Chen, and Wang (2025, https://doi.org/10.1038/s41597-025-05286-0). The Figshare record is titled only `"Data"`, so the dataset name here is that title followed by a short description of the content.
 
 ## Citation and upstream source
 

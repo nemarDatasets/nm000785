@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T11:11:02+00:00",
   "dataset_id": "nm000785",
-  "dataset_title": "fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
+  "dataset_title": "Data: fNIRS and EEG during motor imagery of unilateral upper-limb joint movements",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
