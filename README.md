@@ -22,6 +22,12 @@ The NIRx NIRScout 16x24 sampled at 7.8125 Hz (7.81 Hz rounded). The 8 sources an
 
 The recordings total 34.536 hours. The label `task-motorimagery` covers all eight imagery conditions. Run numbers follow the source blocks. For one participant, run 1 contains blocks 1–4 in a single recording with 200 markers, followed by runs 5–8. The other 17 participants each have eight runs. The source note for sub-05 recommends excluding the first trial of run 6 from analysis. This release preserves it.
 
+## Channel quality
+
+All 6,768 channels are marked `good`. In no channel is the signal, for at least half of the recording, zero or negative, constant, flat at a ceiling (standard deviation below 0.01% of the mean in windows of one second), or below 1% of the typical light of the recording.
+
+**Check sub-10, run 3, before computing HbO and HbR.** This run is much brighter than the other seven runs of the participant: the median of the 850 nm channels is 2.76, against 0.37 to 0.46. In 20 of the 24 channels at 850 nm the values stay above 2.6 all the time, and the pulse is only 6 to 59% as strong as in the other runs. They are probably near the upper limit of the detector, although they are not flat. These 20 channels are all 850 nm channels except S1_D2, S3_D4, S8_D4 and S8_D8.
+
 ## Events
 
 The 141 events tables contain 5,816 markers. Of these tables, 131 have 40 markers, seven have 41, and one each has 42, 47 or 200. Marker counts need not equal the number of usable trials. The paper defines the following trigger codes, also documented in task-motorimagery_events.json.
