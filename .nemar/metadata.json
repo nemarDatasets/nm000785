@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data: Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)",
-  "description": "This dataset contains 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow, and shoulder joints). Data were acquired with a NIRx NIRScout system using 24 source-detector pairs over the left sensorimotor cortex at 760 and 850 nm, and are provided in SNIRF format with trigger events. It is a BIDS-NIRS conversion of the fNIRS portion of a multimodal EEG-fNIRS release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 at 7.8125 Hz using 8 sources and 8 detectors forming 24 channels over the left sensorimotor cortex, at 760 and 850 nm (48 amplitude channels per run). Participants performed eight motor imagery conditions across blocks, totaling 34.5 hours of recording. Optode positions are ICBM152 template cap coordinates.",
+  "description": "This dataset contains 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow, and shoulder). Data were acquired with a NIRx NIRScout system (8 sources, 8 detectors, 24 channels at 760 and 850 nm) over the left sensorimotor cortex and converted to BIDS-NIRS in SNIRF format with trigger events. Simultaneous EEG recordings from the same experiment are available separately.",
+  "methods_description": "Recordings used a NIRx NIRScout 16x24 sampled at 7.8125 Hz, with 8 sources and 8 detectors forming 24 source-detector pairs over the left sensorimotor cortex, measured at 760 and 850 nm (48 channels per run). Participants performed eight motor imagery conditions across blocks, with trigger codes marking each imagined movement. Optode positions are ICBM152 template coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,7 +79,7 @@
     "nirs"
   ],
   "sizes": [
-    "14.96 GB (284 files)"
+    "383 MB (142 files)"
   ],
   "formats": [
     ".html",
@@ -92,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b650851214b75b391d3c3c523c348cb3c229c933a841553ed8e7ff4343671d45"
+  "source_hash": "bc2f79f5f4c3058bf04461c0eddd113e9cfa6a87443bac737b4b9223c23d1a90"
 }
