@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data: Right Upper-Limb Motor Imagery fNIRS Dataset (141 SNIRF runs, Figshare v3)",
-  "description": "This dataset contains 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow, and shoulder). Data were acquired with a NIRx NIRScout system (8 sources, 8 detectors, 24 channels at 760 and 850 nm) over the left sensorimotor cortex and converted to BIDS-NIRS in SNIRF format with trigger events. Simultaneous EEG recordings from the same experiment are available separately.",
-  "methods_description": "Recordings used a NIRx NIRScout 16x24 sampled at 7.8125 Hz, with 8 sources and 8 detectors forming 24 source-detector pairs over the left sensorimotor cortex, measured at 760 and 850 nm (48 channels per run). Participants performed eight motor imagery conditions across blocks, with trigger codes marking each imagined movement. Optode positions are ICBM152 template coordinates.",
+  "description": "This dataset provides 141 raw continuous-wave fNIRS recordings from 18 adults performing motor imagery of eight right upper-limb movements (hand, wrist, elbow and shoulder joints). Data were acquired with a NIRx NIRScout system using 8 sources and 8 detectors over the left sensorimotor cortex and converted to BIDS-NIRS (SNIRF) with trigger events and template optode positions. The simultaneous EEG recordings are available in the original Figshare release and as a separate NEMAR dataset.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout 16x24 at 7.8125 Hz using 8 sources and 8 detectors forming 24 source-detector pairs over the left sensorimotor cortex, measured at 760 and 850 nm (48 channels). Participants performed eight motor imagery conditions across runs, with trigger markers for each trial. Optode positions follow the ICBM152 template cap layout.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,7 @@
       "term": "sensorimotor cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -92,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bc2f79f5f4c3058bf04461c0eddd113e9cfa6a87443bac737b4b9223c23d1a90"
+  "source_hash": "09185c2a4a915a43f415d02c92c108a8b4ac70a96f47553f32f3efa774478243"
 }
