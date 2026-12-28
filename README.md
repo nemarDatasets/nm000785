@@ -14,7 +14,7 @@ The conversion used all 141 NIRx recording folders in FineMI.zip. Each contains 
 
 Earlier Git revisions include the archive, 18 MATLAB files and earlier copies of the 141 SNIRF recordings. Those copies represent the same runs and should not be counted as additional recordings.
 
-The 141 EEG recordings in Neuroscan CNT format, the EEG electrode location file and the 18 separate processed MATLAB files are available in the source release. This tree contains no EEG signals or original source archive.
+The 141 EEG recordings in Neuroscan CNT format, the EEG electrode location file and the 18 separate processed MATLAB files are available in the source release. This tree contains no EEG signals or original source archive. The EEG recordings of the same experiment are available in BIDS format as NEMAR dataset [nm000160](https://nemar.org/dataset/nm000160). The two datasets share no recordings.
 
 ## Recordings
 
